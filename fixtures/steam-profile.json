@@ -1,0 +1,241 @@
+[
+  {
+    "account_id": 458855795,
+    "personaname": "Atsui",
+    "profileurl": "https://steamcommunity.com/profiles/76561198419121523/",
+    "avatar": "https://avatars.steamstatic.com/ca2efd2fb3d17108f7283126ea80065af923a707.jpg",
+    "avatarmedium": "https://avatars.steamstatic.com/ca2efd2fb3d17108f7283126ea80065af923a707_medium.jpg",
+    "avatarfull": "https://avatars.steamstatic.com/ca2efd2fb3d17108f7283126ea80065af923a707_full.jpg",
+    "realname": "Марк",
+    "countrycode": "UA",
+    "last_updated": "2026-11-28T12:03:54Z",
+    "friends": [
+      {
+        "account_id": 45058328,
+        "friend_since": "2026-10-26T17:36:11Z"
+      },
+      {
+        "account_id": 51137813,
+        "friend_since": "2024-12-18T16:29:11Z"
+      },
+      {
+        "account_id": 141210436,
+        "friend_since": "2022-05-18T20:29:57Z"
+      },
+      {
+        "account_id": 187223646,
+        "friend_since": "2022-05-08T21:29:52Z"
+      },
+      {
+        "account_id": 195771479,
+        "friend_since": "2020-08-21T11:41:37Z"
+      },
+      {
+        "account_id": 237570126,
+        "friend_since": "2020-06-23T12:59:43Z"
+      },
+      {
+        "account_id": 242414095,
+        "friend_since": "2022-06-23T22:21:43Z"
+      },
+      {
+        "account_id": 321162201,
+        "friend_since": "2023-09-26T11:01:08Z"
+      },
+      {
+        "account_id": 324253787,
+        "friend_since": "2024-04-26T15:48:57Z"
+      },
+      {
+        "account_id": 379385767,
+        "friend_since": "2023-04-18T17:16:38Z"
+      },
+      {
+        "account_id": 384256359,
+        "friend_since": "2019-11-11T06:38:17Z"
+      },
+      {
+        "account_id": 388403182,
+        "friend_since": "2025-04-12T23:04:56Z"
+      },
+      {
+        "account_id": 391595882,
+        "friend_since": "2023-03-01T20:56:03Z"
+      },
+      {
+        "account_id": 399502796,
+        "friend_since": "2023-10-25T13:24:53Z"
+      },
+      {
+        "account_id": 410493917,
+        "friend_since": "2021-08-31T21:07:21Z"
+      },
+      {
+        "account_id": 432158341,
+        "friend_since": "2023-10-11T09:03:34Z"
+      },
+      {
+        "account_id": 434419245,
+        "friend_since": "2018-12-15T19:55:51Z"
+      },
+      {
+        "account_id": 457258965,
+        "friend_since": "2018-12-06T15:45:20Z"
+      },
+      {
+        "account_id": 486205018,
+        "friend_since": "2024-12-09T20:39:51Z"
+      },
+      {
+        "account_id": 745716491,
+        "friend_since": "2026-07-13T20:39:10Z"
+      },
+      {
+        "account_id": 861496937,
+        "friend_since": "2023-03-11T00:15:25Z"
+      },
+      {
+        "account_id": 863226796,
+        "friend_since": "2024-04-03T21:08:57Z"
+      },
+      {
+        "account_id": 864219593,
+        "friend_since": "2020-11-15T18:37:36Z"
+      },
+      {
+        "account_id": 871072456,
+        "friend_since": "2025-06-07T09:17:44Z"
+      },
+      {
+        "account_id": 892882732,
+        "friend_since": "2020-06-23T12:54:36Z"
+      },
+      {
+        "account_id": 903702226,
+        "friend_since": "2023-03-23T12:53:28Z"
+      },
+      {
+        "account_id": 912695048,
+        "friend_since": "2024-12-09T20:40:53Z"
+      },
+      {
+        "account_id": 913815677,
+        "friend_since": "2020-08-09T20:24:46Z"
+      },
+      {
+        "account_id": 915850369,
+        "friend_since": "2023-10-11T16:29:29Z"
+      },
+      {
+        "account_id": 916133161,
+        "friend_since": "2019-11-11T16:35:19Z"
+      },
+      {
+        "account_id": 922524520,
+        "friend_since": "2021-12-19T00:05:10Z"
+      },
+      {
+        "account_id": 958565273,
+        "friend_since": "2022-05-31T21:18:28Z"
+      },
+      {
+        "account_id": 967848425,
+        "friend_since": "2020-12-04T00:41:30Z"
+      },
+      {
+        "account_id": 980238546,
+        "friend_since": "2025-01-04T21:17:39Z"
+      },
+      {
+        "account_id": 998090100,
+        "friend_since": "2026-03-31T20:35:05Z"
+      },
+      {
+        "account_id": 998138177,
+        "friend_since": "2023-02-05T23:04:46Z"
+      },
+      {
+        "account_id": 1026073833,
+        "friend_since": "2025-09-25T18:57:22Z"
+      },
+      {
+        "account_id": 1030035242,
+        "friend_since": "2023-03-03T20:57:19Z"
+      },
+      {
+        "account_id": 1041297056,
+        "friend_since": "2022-10-15T22:30:25Z"
+      },
+      {
+        "account_id": 1042885207,
+        "friend_since": "2019-11-15T12:01:42Z"
+      },
+      {
+        "account_id": 1049360513,
+        "friend_since": "2021-07-26T19:43:10Z"
+      },
+      {
+        "account_id": 1059908561,
+        "friend_since": "2025-02-16T19:41:22Z"
+      },
+      {
+        "account_id": 1063307073,
+        "friend_since": "2021-07-20T20:16:30Z"
+      },
+      {
+        "account_id": 1069656621,
+        "friend_since": "2024-01-19T19:34:12Z"
+      },
+      {
+        "account_id": 1069864393,
+        "friend_since": "2021-10-11T19:11:26Z"
+      },
+      {
+        "account_id": 1079365079,
+        "friend_since": "2022-04-28T20:54:01Z"
+      },
+      {
+        "account_id": 1089495004,
+        "friend_since": "2021-03-30T19:42:46Z"
+      },
+      {
+        "account_id": 1119300415,
+        "friend_since": "2021-01-10T18:04:38Z"
+      },
+      {
+        "account_id": 1151415561,
+        "friend_since": "2022-03-30T21:05:44Z"
+      },
+      {
+        "account_id": 1167145908,
+        "friend_since": "2021-12-08T00:12:18Z"
+      },
+      {
+        "account_id": 1180405835,
+        "friend_since": "2023-03-06T22:59:34Z"
+      },
+      {
+        "account_id": 1194252434,
+        "friend_since": "2023-09-01T19:13:28Z"
+      },
+      {
+        "account_id": 1444870849,
+        "friend_since": "2022-10-06T13:40:15Z"
+      },
+      {
+        "account_id": 1444918886,
+        "friend_since": "2022-10-06T13:40:36Z"
+      },
+      {
+        "account_id": 1567372958,
+        "friend_since": "2024-04-06T14:10:12Z"
+      },
+      {
+        "account_id": 1769284716,
+        "friend_since": "2025-01-04T21:52:38Z"
+      }
+    ],
+    "matches_played_last_30d": 65,
+    "last_team_avg_badge": null
+  }
+]
